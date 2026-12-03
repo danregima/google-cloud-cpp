@@ -1,0 +1,1 @@
+[{"id": "S2-cpp", "proj": "49427430084", "pool": "github-wif-pool", "prov": "github-wif-provider", "sas": ["github-actions@cloud-cpp-identity-federation.iam.gserviceaccount.com"], "idt_sas": ["github-actions@cloud-cpp-identity-federation.iam.gserviceaccount.com"], "hp": false, "vertex_proj": "cloud-cpp-identity-federation"}]
